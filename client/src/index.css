@@ -1,0 +1,48 @@
+:root {
+  --color-dark-red: #780000;
+  --color-red: #c1121f;
+  --color-cream: #fdf0d5;
+  --color-prussian-blue: #003049;
+  --color-blue: #669bbc;
+
+  --font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --bg-color: var(--color-prussian-blue);
+  --text-color: var(--color-cream);
+  --card-bg: var(--color-blue);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+h1, h2, h3 {
+  color: var(--color-cream);
+}
